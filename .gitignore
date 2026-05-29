@@ -1,0 +1,11 @@
+# dependencies
+node_modules/
+
+# local agent / editor config (contains personal absolute paths)
+.claude/
+
+# macOS
+.DS_Store
+
+# logs
+*.log
